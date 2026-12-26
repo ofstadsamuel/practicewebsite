@@ -7,6 +7,10 @@
 .tab-bar {
   display: flex;
   border-bottom: 2px solid #e2e8f0;
+  position: sticky;
+  top: 0;
+  background-color: #ffffff;
+  z-index: 100;
 }
 .tab-btn {
   background: none;
